@@ -28,9 +28,9 @@ Acts the same as an Amethyst Block, but can also be used in place of Bookshelves
 ### Echo Pedestal
 <img width="134" height="189" alt="pedestal" src="https://github.com/user-attachments/assets/2c32a5d6-49a2-47c3-a10a-4ce5b1738cf6" />
 
-Used to transform certain items into other items.  See JEI for recipes.  Acts as a cool item display.  Capable of producing items otherwise hardly obtainable, like Sculk Catalysts, Bells, Crying Obsidian, Dragon's Breath, and Shulker Shells.
+Used to transform certain items into other items.  See JEI for recipes, or view them [here](Cephelo/MusicBoxMod/tree/main/src/main/resources/data/musicbox/recipe/pedestal).  Acts as a cool item display.  Capable of producing items otherwise hardly obtainable, like Sculk Catalysts, Bells, Crying Obsidian, Dragon's Breath, and Shulker Shells.
 
 ### Music Box
 <img width="272" height="260" alt="musicbox" src="https://github.com/user-attachments/assets/69597b48-8833-43dc-8db3-bb7a33eda3cc" />
 
-Able to create music discs using certain materials.  See JEI for recipes.  You can play a preview of the music disc's sound if the items inside match a recipe.  Crafting can be initiated by pressing the "Begin Crafting" button in the GUI, or with a red stone signal.  Certain recipes can only be initiated if the Music Box sits on top of a fully powered Beacon pyramid.
+Able to create music discs using certain materials.  See JEI for recipes, or view them [here](Cephelo/MusicBoxMod/tree/main/src/main/resources/data/musicbox/recipe/musicbox).  You can play a preview of the music disc's sound if the items inside match a recipe.  Crafting can be initiated by pressing the "Begin Crafting" button in the GUI, or with a red stone signal.  Certain recipes can only be initiated if the Music Box sits on top of a fully powered Beacon pyramid.
