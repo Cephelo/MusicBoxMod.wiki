@@ -3,7 +3,7 @@ A list of all the items in A Music Box and their uses.  See JEI in-game for all 
 ### Old Parchment
 <img width="160" height="160" alt="old_parchment" src="https://github.com/user-attachments/assets/c13d21ec-cb82-40d7-994f-fd0975abf4d2" />
 
-Found uncommonly in Ancient City chests.  Right click to open a screen that clues the player in on where to find resources and how to energize a Music Box.  I had created this item before remembering advancements and wikis existed, but it's still cool.
+Found uncommonly in Ancient City chests.  Right click to open a screen that clues the player in on where to find resources and how to energize a Music Box.  I had created this item before remembering advancements and wikis existed, but it's still cool.  Also a furnace fuel and compostable.
 
 ### Echothyst Shard
 <img width="160" height="160" alt="crystal_shard" src="https://github.com/user-attachments/assets/47c53a5b-7c8f-4474-b9c4-1e24bc6d71e5" />
