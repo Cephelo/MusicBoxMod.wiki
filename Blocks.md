@@ -28,7 +28,7 @@ Acts the same as an Amethyst Block, but can also be used in place of Bookshelves
 ### Echo Pedestal
 <img width="134" height="189" alt="pedestal" src="https://github.com/user-attachments/assets/2c32a5d6-49a2-47c3-a10a-4ce5b1738cf6" />
 
-Used to transform certain items into other items.  See JEI for recipes.  Also acts as a cool item display.
+Used to transform certain items into other items.  See JEI for recipes.  Acts as a cool item display.  Capable of transmuting items otherwise hardly obtainable, like Sculk Catalysts, Bells, Crying Obsidian, Dragon's Breath, and Shulker Shells.
 
 ### Music Box
 <img width="272" height="260" alt="musicbox" src="https://github.com/user-attachments/assets/69597b48-8833-43dc-8db3-bb7a33eda3cc" />
