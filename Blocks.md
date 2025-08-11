@@ -3,7 +3,7 @@ A list of all the blocks in A Music Box and their functions.  See JEI in-game fo
 ### Murichorum Ore
 <img width="272" height="260" alt="ore" src="https://github.com/user-attachments/assets/15cf52fe-3353-40d3-947f-090b82b66833" />
 
-Found under some Chorus Plants in the End Highlands.  You'll be able to tell which ones by listening for its "ghostly singing" and honing in on where it's coming from.  Sings on random tick and when right-clicked.  Drops Raw Murichorum if not mined with Silk Touch.
+Has a 40% chance to be found under Chorus Plants in the End Highlands.  You'll be able to tell which ones by listening for its "ghostly song" and honing in on where it's coming from.  Sings on random tick and when right-clicked.  Drops Raw Murichorum if not mined with Silk Touch.
 
 ### Storage Blocks
 <img width="451" height="236" alt="storage" src="https://github.com/user-attachments/assets/84d5b535-2344-4efb-b515-3dcbf5b6ebd7" />
