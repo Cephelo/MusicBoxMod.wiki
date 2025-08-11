@@ -1,4 +1,4 @@
-A list of all the blocks in A Music Box and their functions.
+A list of all the blocks in A Music Box and their functions.  See JEI in-game for all recipes.
 
 ### Murichorum Ore
 <img width="272" height="260" alt="ore" src="https://github.com/user-attachments/assets/15cf52fe-3353-40d3-947f-090b82b66833" />
